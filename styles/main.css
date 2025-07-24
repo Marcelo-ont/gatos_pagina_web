@@ -1,0 +1,300 @@
+/* Estilos generales */
+:root {
+    --primary-color: #F6A623;
+    --secondary-color: #2E3C4F;
+    --text-dark: #2B2B2B;
+    --text-light: #FAF8F2;
+    --accent-color: #F9C346;
+    --link-color: #3C4F6B;
+    --link-hover: #F6A623;
+    --link-visited: #F9C346;
+    --background-light: #FAF8F2;
+    --background-dark: #2E3C4F;
+    --font-heading: 'Titillium Web', 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', 'Open Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background-color: var(--background-light);
+    line-height: 1.6;
+    padding-top: 100px; /* Para compensar el header fijo */
+    font-size: 1.25rem; /* 20px */
+}
+
+h1 {
+    font-size: 2.5rem; /* 40px */
+    font-family: var(--font-heading);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+}
+
+h2, h3 {
+    font-size: 1.75rem; /* 28px */
+    font-family: var(--font-heading);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+}
+
+h4, h5, h6 {
+    font-size: 1.25rem; /* 20px */
+    font-family: var(--font-heading);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--link-hover);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Sección Hero */
+.hero {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 3rem;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Sección Acerca de */
+.about {
+    padding: 4rem 2rem;
+    background-color: var(--background-light);
+}
+
+.about-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-image img {
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: translateY(-5px);
+}
+
+.about-text h2 {
+    font-size: 1.75rem; /* 28px */
+    color: var(--secondary-color);
+    margin-bottom: 1.5rem;
+}
+
+.about-text p {
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Sección Reserva */
+.reserva {
+    padding: 4rem 2rem;
+    background-color: var(--background-light);
+}
+
+.reserva-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.reserva-text h2 {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 1.5rem;
+}
+
+.reserva-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.reserva-image {
+    max-width: 200px;
+    margin-top: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.reserva-image:hover {
+    transform: rotate(10deg);
+}
+
+/* Formulario */
+.formulario {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    font-size: 1rem; /* 16px */
+}
+
+.form-group input, textarea, select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-size: 1rem; /* 16px */
+}
+
+button, .btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    font-size: 1rem; /* 16px */
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Sección Juego */
+.game-description {
+    padding: 4rem 2rem;
+    background-color: var(--background-light);
+}
+
+.game-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.game-text h2 {
+    font-size: 1.75rem; /* 28px */
+    color: var(--secondary-color);
+    margin-bottom: 1.5rem;
+}
+
+.game-text p {
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.game-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.game-card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos responsivos */
+@media (max-width: 992px) {
+    .about-content,
+    .reserva-content,
+    .game-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .about-image,
+    .reserva-text,
+    .game-text {
+        margin-bottom: 2rem;
+    }
+    
+    .reserva-image {
+        margin: 0 auto 2rem;
+    }
+    
+    .game-cards {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 80px;
+    }
+    
+    .about,
+    .reserva,
+    .game-description {
+        padding: 2rem 1rem;
+    }
+    
+    .about-text h2,
+    .reserva-text h2,
+    .game-text h2 {
+        font-size: 1.5rem; /* 24px for mobile */
+    }
+}
