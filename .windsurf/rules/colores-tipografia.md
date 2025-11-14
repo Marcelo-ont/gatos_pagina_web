@@ -2,28 +2,66 @@
 trigger: always_on
 ---
 
-# Paleta de colores
-- #2E3C4F: Fondo principal, background del header/nav y secciones oscuras. 
-- #2E3C4F: Menú de navegación Fondo. Barra fija superior.
-- #F9C346: Menú de navegación Texto normal. Enlaces del nav en estado normal.
-- #F6A623: Menú de navegación Hover/Activo. Enlace activo o al pasar el ratón.
-- #FAF8F2: Cuerpo (background claro). Background secundario (secciones, tarjetas blancas con toque cálido).
-- #2B2B2B: Texto sobre background claro.
-- #F9C346: Texto sobre background oscuro. Texto principal sobre fondos oscuros.
-- #3C4F6B: Enlaces. Links inline en párrafos, títulos secundarios.
-- #F6A623: Enlace (hover). Color al pasar el ratón.
-- #F9C346: Enlace visitados
-- #F6A623: Botón principal. Fondo de botón
-- #2B2B2B: Texto de botón principal.
-- #F9C346: Botón principal (hover). Estado hover del botón.
-- #2E3C4F: Botón secundario. Fondo blanco, borde #2E3B41, texto #FAF8F2.
-- #2B2B2B: Footer – fondo. Fondo oscuro del pie de página.
-- #F2E4C4: Footer – texto. Texto y enlaces en el footer.
-- #F6A623: Footer enlaces en el footer.
-- #D9A52E: Footer hover.
+Paleta de colores
 
-# Tipografía
-- Encabezados y títulos: Titillium Web con peso 600 o 700. Segunda opcion Bebas Neue Regular 
-- Texto de menú de navegación: Titillium Web con peso 600 o 700 con transformación uppercase. Segunda opcion Bebas Neue Regular mayúsculas
-- Cuerpo de texto / párrafos / enlaces: Inter con peso 400 o 500. Segunda opcion Open Sans con peso 400
-- Texto de botones: Titillium Web con peso 600 o 700 en mayúscula. Segunda opcion Open Neue en mayúscula
+#13324A: Fondo principal. Background del header/nav y secciones oscuras.
+
+#13324A: Menú de navegación (fondo). Barra superior fija.
+
+#F2C556: Menú de navegación (texto normal). Enlaces del nav en estado normal.
+
+#E58A2E: Menú de navegación (hover/activo). Color al pasar el ratón o enlace activo.
+
+#F4E8D4: Cuerpo (background claro). Secciones y tarjetas con fondo cálido.
+
+#152B3D: Texto sobre background claro.
+
+#F4F4F2: Texto sobre background oscuro. Titulares y párrafos en secciones oscuras.
+
+#2A4864: Enlaces estándar en contenido. Links inline y títulos secundarios.
+
+#FF9B29: Enlaces (hover). Color al pasar el ratón.
+
+#D5A647: Enlaces visitados.
+
+#F2C556: Botón principal (fondo).
+
+#13324A: Texto del botón principal.
+
+#FFD04D: Botón principal (hover).
+
+#13324A: Botón secundario. Fondo azul petróleo con borde y texto en dorado (#F2C556).
+
+#0A1A27: Footer – fondo. Parte inferior en azul oscuro profundo.
+
+#D9DFE4: Footer – texto general.
+
+#F2C556: Footer – enlaces.
+
+#E58A2E: Footer – hover.
+
+Tipografía
+
+Encabezados y títulos:
+
+Principal: Montserrat ExtraBold / Black
+
+Alternativa: Poppins ExtraBold
+
+Texto de menú de navegación:
+
+Principal: Montserrat SemiBold en mayúsculas.
+
+Alternativa: Poppins SemiBold en mayúsculas.
+
+Cuerpo de texto / párrafos / enlaces:
+
+Principal: Montserrat Regular o Medium
+
+Alternativa: Poppins Regular
+
+Texto de botones:
+
+Principal: Montserrat Bold en mayúsculas.
+
+Alternativa: Poppins Bold en mayúsculas.

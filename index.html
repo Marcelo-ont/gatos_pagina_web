@@ -3,111 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Michis vs Humanos - Juego de Cartas</title>
+    <title>Michis Contra Humanos - Juego de Cartas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&family=Open+Sans:wght@400;700&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/header.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/footer.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <a href="index.html">
-                    <img src="images/logo.png" alt="Michis vs Humanos">
-                </a>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__logo">
+                <img src="images/logo.png" alt="Michis Contra Humanos">
             </div>
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Inicio</a></li>
-                <li><a href="juego.html">El Juego</a></li>
+            <ul class="nav__menu">
+                <li><a href="index.html" class="nav__link active" data-page="inicio">Inicio</a></li>
+                <li><a href="juego.html" class="nav__link" data-page="juego">El Juego</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section class="hero">
-            <img src="images/michis_vs_humanos.png" alt="Michis vs Humanos - Juego de Cartas" class="hero-image">
+            <img src="images/michis_vs_humanos.png" alt="Michis Contra Humanos" class="hero__image">
         </section>
 
-        <section class="about">
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="images/michis_contra_humanos_packaging_v2.png" alt="Michis vs Humanos - Pack">
-                </div>
-                <div class="about-text">
-                    <h2>La Historia</h2>
-                    <p>Mi gato se llama Marte, sí, como el planeta, nos encanta en casa la astronomía y todo lo que tiene que ver con observación de las estrellas. También Marte es el dios de la guerra en la mitología romana, y la verdad es que ese nombre le pega muchísimo ya que las noches se convierten en una batalla con el fucking cat. Si buscáis en Tik Tok, "mi gato no me deja dormir" y os partís de risa viendo reels de gatos, pensad que ese es mi gato y que hace un combo completo. Pero esto se va a acabar. Le he declarado la guerra a Marte.</p>
+        <section id="inicio" class="section section--light">
+            <div class="container">
+                <div class="grid">
+                    <div class="grid__item">
+                        <img src="images/michis_contra_humanos_packaging_v2.png" alt="Packaging del Juego" class="section__image">
+                    </div>
+                    <div class="grid__item">
+                        <h1 class="section__title">Michis Contra Humanos</h1>
+                        <p class="section__text">
+                            Mi gato se llama Marte, sí, como el planeta. En casa nos encanta la astronomía y todo lo relacionado con observar las estrellas. También Marte es el dios de la guerra en la mitología romana, y la verdad es que ese nombre le pega muchísimo; las noches se convierten en una batalla con el fucking cat. Si buscáis en TikTok "mi gato no me deja dormir" y os partís de risa viendo reels de gatos, pensad que ese es mi gato y que hace un combo completo. Pero esto se va a acabar. Le he declarado la guerra a Marte.
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="reserva">
-            <div class="reserva-content">
-                <div class="reserva-text">
-                    <h2>Reserva</h2>
-                    <p>Reserva ya tu juego y recibe tu llavero funko pop de nuestro gato ninja</p>
-                    <img src="images/llavero_gato_ninja_sin_fondo.png" alt="Llavero Gato Ninja" class="reserva-image">
-                </div>
-                <div class="formulario">
-                    <form id="reserva-form">
-                        <div class="form-group">
-                            <label for="nombre">Nombre:</label>
-                            <input type="text" id="nombre" name="nombre" required>
+        <section id="reserva" class="section section--dark">
+            <div class="container">
+                <div class="grid grid--reverse">
+                    <div class="grid__item">
+                        <div class="reserva">
+                            <h2 class="section__title">Reserva ya tu juego</h2>
+                            <p class="section__text">Recibe tu llavero Funko Pop de nuestro gato ninja con cada reserva.</p>
+                            <form class="form">
+                                <div class="form__group">
+                                    <label for="nombre" class="form__label">Nombre completo</label>
+                                    <input type="text" id="nombre" class="form__input" required>
+                                </div>
+                                <div class="form__group">
+                                    <label for="email" class="form__label">Correo electrónico</label>
+                                    <input type="email" id="email" class="form__input" required>
+                                </div>
+                                <button type="submit" class="button button--primary">Reservar ahora</button>
+                            </form>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email:</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="direccion">Dirección:</label>
-                            <textarea id="direccion" name="direccion" rows="5" required></textarea>
-                        </div>
-                        <div class="form-group">
-                            <label for="ciudad">Ciudad:</label>
-                            <input type="text" id="ciudad" name="ciudad" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="provincia">Provincia:</label>
-                            <input type="text" id="provincia" name="provincia" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="cantidad">Cantidad:</label>
-                            <select id="cantidad" name="cantidad" required>
-                                <option value="1">1 unidad</option>
-                                <option value="2">2 unidades</option>
-                                <option value="3">3 unidades</option>
-                                <option value="4">4 unidades</option>
-                                <option value="5">5+ unidades</option>
-                            </select>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Reservar ahora</button>
-                    </form>
+                    </div>
+                    <div class="grid__item">
+                        <img src="images/llavero_gato_ninja_sin_fondo.png" alt="Llavero Gato Ninja" class="section__image">
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <img src="images/logo.png" alt="Michis vs Humanos">
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <img src="images/logo.png" alt="Michis Contra Humanos" class="footer__logo-img">
+                </div>
+                <div class="footer__links">
+                    <a href="#" class="footer__link">Términos y condiciones</a>
+                    <a href="#" class="footer__link">Política de privacidad</a>
+                    <a href="#" class="footer__link">Contacto</a>
+                </div>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link">Instagram</a>
+                    <a href="#" class="footer__social-link">Twitter</a>
+                    <a href="#" class="footer__social-link">Facebook</a>
+                </div>
             </div>
-            <div class="footer-links">
-                <a href="#">Términos y condiciones</a>
-                <a href="#">Política de privacidad</a>
-                <a href="#">Contacto</a>
+            <div class="footer__copy">
+                <p>&copy; 2025 Michis Contra Humanos. Todos los derechos reservados.</p>
             </div>
-            <div class="footer-social">
-                <a href="#" class="social-icon">FB</a>
-                <a href="#" class="social-icon">IG</a>
-                <a href="#" class="social-icon">TW</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Michis vs Humanos. Todos los derechos reservados.</p>
         </div>
     </footer>
+    <script src="js/main.js"></script>
 </body>
 </html>
